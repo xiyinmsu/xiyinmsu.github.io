@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 448" width="900" height="448" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" role="img" aria-label="Emu Video pairwise human evaluation against nine systems: share of pairs where raters preferred Emu Video, on quality and on text faithfulness. Every bar is above 50 percent, most above 80.">
+<title>Emu Video pairwise human evaluation against nine systems: share of pairs where raters preferred Emu Video, on quality and on text faithfulness. Every bar is above 50 percent, most above 80.</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#C9CFD6"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#C8871A"/></marker></defs>
+<rect width="900" height="448" fill="#FFFFFF"/>
+<rect x="0" y="10" width="12" height="12" rx="2" fill="#C8871A"/>
+<text x="18" y="21" font-size="12.5" fill="#2B2F33" text-anchor="start" font-weight="normal" font-style="normal">quality</text>
+<rect x="90" y="10" width="12" height="12" rx="2" fill="#2E8E99"/>
+<text x="108" y="21" font-size="12.5" fill="#2B2F33" text-anchor="start" font-weight="normal" font-style="normal">text faithfulness</text>
+<text x="900" y="21" font-size="11.5" fill="#6B7280" text-anchor="end" font-weight="normal" font-style="normal">share of pairs where raters preferred Emu Video, %</text>
+<line x1="190.0" y1="38" x2="190.0" y2="404" stroke="#E5E8EC" stroke-width="1"/>
+<text x="190.0" y="422" font-size="11.5" fill="#6B7280" text-anchor="middle" font-weight="normal" font-style="normal">0</text>
+<line x1="352.5" y1="38" x2="352.5" y2="404" stroke="#E5E8EC" stroke-width="1"/>
+<text x="352.5" y="422" font-size="11.5" fill="#6B7280" text-anchor="middle" font-weight="normal" font-style="normal">25</text>
+<line x1="515.0" y1="38" x2="515.0" y2="404" stroke="#C9CFD6" stroke-width="1" stroke-dasharray="5 5"/>
+<text x="515.0" y="422" font-size="11.5" fill="#6B7280" text-anchor="middle" font-weight="normal" font-style="normal">50 · tie</text>
+<line x1="677.5" y1="38" x2="677.5" y2="404" stroke="#E5E8EC" stroke-width="1"/>
+<text x="677.5" y="422" font-size="11.5" fill="#6B7280" text-anchor="middle" font-weight="normal" font-style="normal">75</text>
+<line x1="840.0" y1="38" x2="840.0" y2="404" stroke="#E5E8EC" stroke-width="1"/>
+<text x="840.0" y="422" font-size="11.5" fill="#6B7280" text-anchor="middle" font-weight="normal" font-style="normal">100 %</text>
+<text x="180" y="67" font-size="12.5" fill="#2B2F33" text-anchor="end" font-weight="normal" font-style="normal">Pika Labs</text>
+<path d="M191 48 h635.25 a4 4 0 0 1 4 4 v6 a4 4 0 0 1 -4 4 h-635.25 z" fill="#C8871A"/>
+<text x="836.25" y="59" font-size="11" fill="#2B2F33" text-anchor="start" font-weight="normal" font-style="normal">98.5</text>
+<path d="M191 64 h624.85 a4 4 0 0 1 4 4 v6 a4 4 0 0 1 -4 4 h-624.85 z" fill="#2E8E99"/>
+<text x="825.85" y="75" font-size="11" fill="#2B2F33" text-anchor="start" font-weight="normal" font-style="normal">96.9</text>
+<text x="180" y="107" font-size="12.5" fill="#2B2F33" text-anchor="end" font-weight="normal" font-style="normal">Gen-2 (Runway)</text>
+<path d="M191 88 h505.25 a4 4 0 0 1 4 4 v6 a4 4 0 0 1 -4 4 h-505.25 z" fill="#C8871A"/>
+<text x="706.25" y="99" font-size="11" fill="#2B2F33" text-anchor="start" font-weight="normal" font-style="normal">78.5</text>
+<path d="M191 104 h565.05 a4 4 0 0 1 4 4 v6 a4 4 0 0 1 -4 4 h-565.05 z" fill="#2E8E99"/>
+<text x="766.05" y="115" font-size="11" fill="#2B2F33" text-anchor="start" font-weight="normal" font-style="normal">87.7</text>
+<text x="180" y="147" font-size="12.5" fill="#2B2F33" text-anchor="end" font-weight="normal" font-style="normal">CogVideo</text>
+<path d="M191 128 h645.0 a4 4 0 0 1 4 4 v6 a4 4 0 0 1 -4 4 h-645.0 z" fill="#C8871A"/>
+<text x="846.0" y="139" font-size="11" fill="#2B2F33" text-anchor="start" font-weight="normal" font-style="normal">100</text>
+<path d="M191 144 h645.0 a4 4 0 0 1 4 4 v6 a4 4 0 0 1 -4 4 h-645.0 z" fill="#2E8E99"/>
+<text x="846.0" y="155" font-size="11" fill="#2B2F33" text-anchor="start" font-weight="normal" font-style="normal">100</text>
+<text x="180" y="187" font-size="12.5" fill="#2B2F33" text-anchor="end" font-weight="normal" font-style="normal">Reuse &amp; Diffuse</text>
+<path d="M191 168 h617.0500000000001 a4 4 0 0 1 4 4 v6 a4 4 0 0 1 -4 4 h-617.0500000000001 z" fill="#C8871A"/>
+<text x="818.0500000000001" y="179" font-size="11" fill="#2B2F33" text-anchor="start" font-weight="normal" font-style="normal">95.7</text>
+<path d="M191 184 h560.5 a4 4 0 0 1 4 4 v6 a4 4 0 0 1 -4 4 h-560.5 z" fill="#2E8E99"/>
+<text x="761.5" y="195" font-size="11" fill="#2B2F33" text-anchor="start" font-weight="normal" font-style="normal">87</text>
+<text x="180" y="227" font-size="12.5" fill="#2B2F33" text-anchor="end" font-weight="normal" font-style="normal">PYOCO</text>
+<path d="M191 208 h583.25 a4 4 0 0 1 4 4 v6 a4 4 0 0 1 -4 4 h-583.25 z" fill="#C8871A"/>
+<text x="784.25" y="219" font-size="11" fill="#2B2F33" text-anchor="start" font-weight="normal" font-style="normal">90.5</text>
+<path d="M191 224 h522.15 a4 4 0 0 1 4 4 v6 a4 4 0 0 1 -4 4 h-522.15 z" fill="#2E8E99"/>
+<text x="723.15" y="235" font-size="11" fill="#2B2F33" text-anchor="start" font-weight="normal" font-style="normal">81.1</text>
+<text x="180" y="267" font-size="12.5" fill="#2B2F33" text-anchor="end" font-weight="normal" font-style="normal">Align Your Latents</text>
+<path d="M191 248 h594.9499999999999 a4 4 0 0 1 4 4 v6 a4 4 0 0 1 -4 4 h-594.9499999999999 z" fill="#C8871A"/>
+<text x="795.9499999999999" y="259" font-size="11" fill="#2B2F33" text-anchor="start" font-weight="normal" font-style="normal">92.3</text>
+<path d="M191 264 h625.5 a4 4 0 0 1 4 4 v6 a4 4 0 0 1 -4 4 h-625.5 z" fill="#2E8E99"/>
+<text x="826.5" y="275" font-size="11" fill="#2B2F33" text-anchor="start" font-weight="normal" font-style="normal">97</text>
+<text x="180" y="307" font-size="12.5" fill="#2B2F33" text-anchor="end" font-weight="normal" font-style="normal">Imagen Video</text>
+<path d="M191 288 h526.6999999999999 a4 4 0 0 1 4 4 v6 a4 4 0 0 1 -4 4 h-526.6999999999999 z" fill="#C8871A"/>
+<text x="727.6999999999999" y="299" font-size="11" fill="#2B2F33" text-anchor="start" font-weight="normal" font-style="normal">81.8</text>
+<path d="M191 304 h361.5999999999999 a4 4 0 0 1 4 4 v6 a4 4 0 0 1 -4 4 h-361.5999999999999 z" fill="#2E8E99"/>
+<text x="562.5999999999999" y="315" font-size="11" fill="#2B2F33" text-anchor="start" font-weight="normal" font-style="normal">56.4</text>
+<text x="180" y="347" font-size="12.5" fill="#2B2F33" text-anchor="end" font-weight="700" font-style="normal">Make-A-Video</text>
+<path d="M191 328 h624.1999999999999 a4 4 0 0 1 4 4 v6 a4 4 0 0 1 -4 4 h-624.1999999999999 z" fill="#C8871A"/>
+<text x="825.1999999999999" y="339" font-size="11" fill="#2B2F33" text-anchor="start" font-weight="normal" font-style="normal">96.8</text>
+<path d="M191 344 h548.15 a4 4 0 0 1 4 4 v6 a4 4 0 0 1 -4 4 h-548.15 z" fill="#2E8E99"/>
+<text x="749.15" y="355" font-size="11" fill="#2B2F33" text-anchor="start" font-weight="normal" font-style="normal">85.1</text>
+<text x="180" y="387" font-size="12.5" fill="#2B2F33" text-anchor="end" font-weight="normal" font-style="normal">ModelScope</text>
+<path d="M191 368 h634.6 a4 4 0 0 1 4 4 v6 a4 4 0 0 1 -4 4 h-634.6 z" fill="#C8871A"/>
+<text x="835.6" y="379" font-size="11" fill="#2B2F33" text-anchor="start" font-weight="normal" font-style="normal">98.4</text>
+<path d="M191 384 h645.0 a4 4 0 0 1 4 4 v6 a4 4 0 0 1 -4 4 h-645.0 z" fill="#2E8E99"/>
+<text x="846.0" y="395" font-size="11" fill="#2B2F33" text-anchor="start" font-weight="normal" font-style="normal">100</text>
+</svg>

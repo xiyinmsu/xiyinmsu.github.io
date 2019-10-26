@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 250" width="900" height="250" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" role="img" aria-label="Movie Gen architecture. The prompt is rewritten by a distilled LLaMa3 and read by three text encoders, which feed the transformer through cross-attention. The video path: temporal autoencoder, patchify, a 30B transformer trained with flow matching, the autoencoder decoder, and a 7B upsampler to 1080p.">
+<title>Movie Gen architecture. The prompt is rewritten by a distilled LLaMa3 and read by three text encoders, which feed the transformer through cross-attention. The video path: temporal autoencoder, patchify, a 30B transformer trained with flow matching, the autoencoder decoder, and a 7B upsampler to 1080p.</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#C9CFD6"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#C8871A"/></marker></defs>
+<rect width="900" height="250" fill="#FFFFFF"/>
+<text x="0" y="44" font-size="12.5" fill="#2E8E99" text-anchor="start" font-weight="normal" font-style="italic">“FPS-16. A sloth with pink</text>
+<text x="0" y="60" font-size="12.5" fill="#2E8E99" text-anchor="start" font-weight="normal" font-style="italic">sunglasses lays on a donut float…”</text>
+<path d="M212 50 L238 50" fill="none" stroke="#C9CFD6" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="240" y="20" width="170" height="60" rx="8" fill="#E6F3F5" stroke="#2E8E99" stroke-width="1.5"/>
+<text x="325.0" y="46.0125" font-size="13" fill="#2B2F33" text-anchor="middle" font-weight="600" font-style="normal">Prompt rewriter</text>
+<text x="325.0" y="64.3875" font-size="11.5" fill="#6B7280" text-anchor="middle" font-weight="normal" font-style="normal">distilled LLaMa3 · long captions</text>
+<path d="M410 50 L436 50" fill="none" stroke="#C9CFD6" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="438" y="20" width="230" height="60" rx="8" fill="#E6F3F5" stroke="#2E8E99" stroke-width="1.5"/>
+<text x="553.0" y="46.0125" font-size="13" fill="#2B2F33" text-anchor="middle" font-weight="600" font-style="normal">Three text encoders</text>
+<text x="553.0" y="64.3875" font-size="11.5" fill="#6B7280" text-anchor="middle" font-weight="normal" font-style="normal">UL2 · Long-prompt MetaCLIP · ByT5</text>
+<path d="M668 50 L700 50 L700 128 L575 128 L575 166" fill="none" stroke="#C9CFD6" stroke-width="1.6" marker-end="url(#ah)"/>
+<text x="582" y="150" font-size="11.5" fill="#6B7280" text-anchor="start" font-weight="normal" font-style="normal">cross-attention</text>
+<text x="710" y="120" font-size="12" fill="#2B2F33" text-anchor="start" font-weight="600" font-style="normal">Objective: flow matching</text>
+<text x="710" y="136" font-size="11.5" fill="#6B7280" text-anchor="start" font-weight="normal" font-style="normal">straight path from noise to latent,</text>
+<text x="710" y="150" font-size="11.5" fill="#6B7280" text-anchor="start" font-weight="normal" font-style="normal">the transformer predicts the velocity</text>
+<rect x="0" y="168" width="128" height="70" rx="8" fill="#F3F4F6" stroke="#C9CFD6" stroke-width="1.5"/>
+<text x="64.0" y="191.825" font-size="13" fill="#2B2F33" text-anchor="middle" font-weight="600" font-style="normal">TAE encoder</text>
+<text x="64.0" y="210.2" font-size="11.5" fill="#6B7280" text-anchor="middle" font-weight="normal" font-style="normal">8×8×8</text>
+<text x="64.0" y="224.575" font-size="11.5" fill="#6B7280" text-anchor="middle" font-weight="normal" font-style="normal">16 channels</text>
+<path d="M128 203 L152 203" fill="none" stroke="#C9CFD6" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="154" y="168" width="150" height="70" rx="8" fill="#F3F4F6" stroke="#C9CFD6" stroke-width="1.5"/>
+<text x="229.0" y="191.825" font-size="13" fill="#2B2F33" text-anchor="middle" font-weight="600" font-style="normal">Patchify</text>
+<text x="229.0" y="210.2" font-size="11.5" fill="#6B7280" text-anchor="middle" font-weight="normal" font-style="normal">1×2×2</text>
+<text x="229.0" y="224.575" font-size="11.5" fill="#6B7280" text-anchor="middle" font-weight="normal" font-style="normal">73K tokens for 16 s</text>
+<path d="M304 203 L328 203" fill="none" stroke="#C9CFD6" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="330" y="168" width="300" height="70" rx="8" fill="#FFF4E0" stroke="#C8871A" stroke-width="1.5"/>
+<text x="480.0" y="191.825" font-size="13" fill="#2B2F33" text-anchor="middle" font-weight="600" font-style="normal">Transformer · 30B</text>
+<text x="480.0" y="210.2" font-size="11.5" fill="#6B7280" text-anchor="middle" font-weight="normal" font-style="normal">48 layers · dim 6144</text>
+<text x="480.0" y="224.575" font-size="11.5" fill="#6B7280" text-anchor="middle" font-weight="normal" font-style="normal">LLaMa3 block, bidirectional, adaLN for t</text>
+<path d="M630 203 L654 203" fill="none" stroke="#C9CFD6" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="656" y="168" width="112" height="70" rx="8" fill="#F3F4F6" stroke="#C9CFD6" stroke-width="1.5"/>
+<text x="712.0" y="191.825" font-size="13" fill="#2B2F33" text-anchor="middle" font-weight="600" font-style="normal">TAE decoder</text>
+<text x="712.0" y="210.2" font-size="11.5" fill="#6B7280" text-anchor="middle" font-weight="normal" font-style="normal">768 px · 16 s</text>
+<text x="712.0" y="224.575" font-size="11.5" fill="#6B7280" text-anchor="middle" font-weight="normal" font-style="normal">16 fps</text>
+<path d="M768 203 L792 203" fill="none" stroke="#C9CFD6" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="794" y="168" width="106" height="70" rx="8" fill="#F3F4F6" stroke="#C9CFD6" stroke-width="1.5"/>
+<text x="847.0" y="191.825" font-size="13" fill="#2B2F33" text-anchor="middle" font-weight="600" font-style="normal">Upsampler</text>
+<text x="847.0" y="210.2" font-size="11.5" fill="#6B7280" text-anchor="middle" font-weight="normal" font-style="normal">7B · per frame</text>
+<text x="847.0" y="224.575" font-size="11.5" fill="#6B7280" text-anchor="middle" font-weight="normal" font-style="normal">to 1080p</text>
+</svg>

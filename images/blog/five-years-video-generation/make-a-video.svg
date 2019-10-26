@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" width="900" height="330" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" role="img" aria-label="Make-A-Video architecture. Top row, from the image model: text encoder, prior, CLIP image embedding, image decoder. Bottom row, the video stages: spatio-temporal decoder initialised from the image decoder, frame interpolation, spatio-temporal super-resolution, spatial super-resolution.">
+<title>Make-A-Video architecture. Top row, from the image model: text encoder, prior, CLIP image embedding, image decoder. Bottom row, the video stages: spatio-temporal decoder initialised from the image decoder, frame interpolation, spatio-temporal super-resolution, spatial super-resolution.</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#C9CFD6"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#C8871A"/></marker></defs>
+<rect width="900" height="330" fill="#FFFFFF"/>
+<text x="0" y="44" font-size="12.5" fill="#2E8E99" text-anchor="start" font-weight="normal" font-style="italic">“a person doing yoga</text>
+<text x="0" y="60" font-size="12.5" fill="#2E8E99" text-anchor="start" font-weight="normal" font-style="italic">outdoors during a sunrise”</text>
+<path d="M150 52 L172 52" fill="none" stroke="#C9CFD6" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="174" y="24" width="104" height="56" rx="8" fill="#E6F3F5" stroke="#2E8E99" stroke-width="1.5"/>
+<text x="226.0" y="48.325" font-size="13" fill="#2B2F33" text-anchor="middle" font-weight="600" font-style="normal">Text encoder</text>
+<text x="226.0" y="66.075" font-size="11" fill="#6B7280" text-anchor="middle" font-weight="normal" font-style="normal">CLIP text</text>
+<path d="M278 52 L304 52" fill="none" stroke="#C9CFD6" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="306" y="24" width="112" height="56" rx="8" fill="#E6F3F5" stroke="#2E8E99" stroke-width="1.5"/>
+<text x="362.0" y="48.325" font-size="13" fill="#2B2F33" text-anchor="middle" font-weight="600" font-style="normal">Prior</text>
+<text x="362.0" y="66.075" font-size="11" fill="#6B7280" text-anchor="middle" font-weight="normal" font-style="normal">text to image emb.</text>
+<path d="M418 52 L444 52" fill="none" stroke="#C9CFD6" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="446" y="24" width="150" height="56" rx="8" fill="#E6F3F5" stroke="#2E8E99" stroke-width="1.5"/>
+<text x="521.0" y="48.325" font-size="13" fill="#2B2F33" text-anchor="middle" font-weight="600" font-style="normal">CLIP image embedding</text>
+<text x="521.0" y="66.075" font-size="11" fill="#6B7280" text-anchor="middle" font-weight="normal" font-style="normal">as in DALL-E 2</text>
+<path d="M596 52 L622 52" fill="none" stroke="#C9CFD6" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="624" y="24" width="150" height="56" rx="8" fill="#E6F3F5" stroke="#2E8E99" stroke-width="1.5"/>
+<text x="699.0" y="48.325" font-size="13" fill="#2B2F33" text-anchor="middle" font-weight="600" font-style="normal">Image decoder</text>
+<text x="699.0" y="66.075" font-size="11" fill="#6B7280" text-anchor="middle" font-weight="normal" font-style="normal">D · U-Net, 64 px</text>
+<path d="M521 80 L521 112 L40 112 L40 166" fill="none" stroke="#C9CFD6" stroke-width="1.6" marker-end="url(#ah)"/>
+<path d="M699 80 L699 128 L110 128 L110 166" fill="none" stroke="#C8871A" stroke-width="1.6" marker-end="url(#ah-amber)" stroke-dasharray="7 5"/>
+<text x="360" y="146" font-size="11.5" fill="#C8871A" text-anchor="start" font-weight="600" font-style="normal">weights copied, then fine-tuned with new temporal layers</text>
+<rect x="0" y="168" width="170" height="70" rx="8" fill="#FFF4E0" stroke="#C8871A" stroke-width="1.5"/>
+<text x="85.0" y="199.0125" font-size="13" fill="#2B2F33" text-anchor="middle" font-weight="600" font-style="normal">Spatio-temporal decoder</text>
+<text x="85.0" y="217.3875" font-size="11.5" fill="#6B7280" text-anchor="middle" font-weight="normal" font-style="normal">Dᵗ · U-Net + time</text>
+<text x="85.0" y="258" font-size="11.5" fill="#6B7280" text-anchor="middle" font-weight="normal" font-style="normal">16 frames · 64 px</text>
+<path d="M170 203.0 L243 203.0" fill="none" stroke="#C9CFD6" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="243" y="168" width="170" height="70" rx="8" fill="#FFF4E0" stroke="#C8871A" stroke-width="1.5"/>
+<text x="328.0" y="199.0125" font-size="13" fill="#2B2F33" text-anchor="middle" font-weight="600" font-style="normal">Frame interpolation</text>
+<text x="328.0" y="217.3875" font-size="11.5" fill="#6B7280" text-anchor="middle" font-weight="normal" font-style="normal">↑F</text>
+<text x="328.0" y="258" font-size="11.5" fill="#6B7280" text-anchor="middle" font-weight="normal" font-style="normal">76 frames · 64 px</text>
+<path d="M413 203.0 L486 203.0" fill="none" stroke="#C9CFD6" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="486" y="168" width="170" height="70" rx="8" fill="#FFF4E0" stroke="#C8871A" stroke-width="1.5"/>
+<text x="571.0" y="199.0125" font-size="13" fill="#2B2F33" text-anchor="middle" font-weight="600" font-style="normal">Spatio-temporal super-res</text>
+<text x="571.0" y="217.3875" font-size="11.5" fill="#6B7280" text-anchor="middle" font-weight="normal" font-style="normal">SRₗᵗ</text>
+<text x="571.0" y="258" font-size="11.5" fill="#6B7280" text-anchor="middle" font-weight="normal" font-style="normal">76 frames · 256 px</text>
+<path d="M656 203.0 L729 203.0" fill="none" stroke="#C9CFD6" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="729" y="168" width="170" height="70" rx="8" fill="#FFF4E0" stroke="#C8871A" stroke-width="1.5"/>
+<text x="814.0" y="199.0125" font-size="13" fill="#2B2F33" text-anchor="middle" font-weight="600" font-style="normal">Spatial super-res</text>
+<text x="814.0" y="217.3875" font-size="11.5" fill="#6B7280" text-anchor="middle" font-weight="normal" font-style="normal">SRₕ · per frame</text>
+<text x="814.0" y="258" font-size="11.5" fill="#6B7280" text-anchor="middle" font-weight="normal" font-style="normal">76 frames · 768 px</text>
+<rect x="0" y="290" width="14" height="14" rx="3" fill="#E6F3F5" stroke="#2E8E99"/>
+<text x="20" y="301" font-size="12" fill="#2B2F33" text-anchor="start" font-weight="normal" font-style="normal">from the image model, trained on text-image pairs</text>
+<rect x="330" y="290" width="14" height="14" rx="3" fill="#FFF4E0" stroke="#C8871A"/>
+<text x="350" y="301" font-size="12" fill="#2B2F33" text-anchor="start" font-weight="normal" font-style="normal">video stages, trained on unlabeled video; Dᵗ starts from D</text>
+</svg>
